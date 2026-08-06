@@ -16,6 +16,9 @@ Rather than relying on generic `<div>` containers, this site was engineered from
 
 - **HTML5** (Semantic & WCAG 2.1 AA Compliant)
 - **CSS3** (Flexbox, Grid, CSS Variables, and Glassmorphic UI design)
+   ## DIRECT LINK
+  https://resume-website.welid-noureldin.workers.dev/
+   
 
 ## 🚀 How to Run Locally
 
